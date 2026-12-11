@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Sigur online: informații despre riscurile de pe internet și protejarea conturilor personale.">
+    <title>Contact | Sigur online</title>
+    <link rel="icon" href="../images/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../css/styles.css">
+    <script src="../js/script.js" defer></script>
+</head>
+<body id="sus">
+    <a class="skip-link" href="#continut">Sari la conținut</a>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="../index.html"><img src="../images/logo.svg" alt="" width="38" height="38">Sigur online</a>
+            <button class="menu-button" type="button" aria-expanded="false" aria-controls="meniu" hidden>Meniu</button>
+            <nav id="meniu" aria-label="Meniu principal">
+        <a href="../index.html">Acasă</a>
+        <a href="../pages/riscuri.html">Riscuri online</a>
+        <a href="../pages/ghid.html">Ghid practic</a>
+        <a href="../pages/contact.html" class="active" aria-current="page">Contact</a>
+            </nav>
+        </div>
+    </header>
+    <main id="continut">
+        <section class="container page-heading">
+            <p class="eyebrow">Despre acest proiect</p>
+            <h1>Contact</h1>
+            <p class="lead">Site realizat de Stoian Oktavian în cadrul lucrului individual la disciplina HTML, CSS, Universitatea de Stat din Moldova.</p>
+        </section>
+        <section class="container contact-layout">
+            <div>
+                <h2>Lasă o sugestie</h2>
+                <p>Formularul demonstrează completarea și validarea datelor. Mesajul este afișat doar pe această pagină, fără a fi trimis sau salvat.</p>
+                <form id="formular">
+                    <label for="nume">Nume</label>
+                    <input id="nume" name="nume" type="text" autocomplete="name" required maxlength="80">
+                    <label for="email">E-mail</label>
+                    <input id="email" name="email" type="email" autocomplete="email" required maxlength="120">
+                    <label for="mesaj">Mesaj</label>
+                    <textarea id="mesaj" name="mesaj" rows="5" required minlength="10" maxlength="1000"></textarea>
+                    <button class="button" type="submit">Previzualizează mesajul</button>
+                    <p id="rezultat" class="form-result" role="status" hidden></p>
+                </form>
+                <noscript><p>Pentru previzualizare, activează JavaScript. Formularul nu transmite mesaje.</p></noscript>
+            </div>
+            <div class="map-panel">
+                <h2>Locul de studii</h2>
+                <p>Universitatea de Stat din Moldova<br>str. Alexei Mateevici, 60, Chișinău</p>
+                <iframe class="map" src="https://maps.google.com/maps?q=Universitatea%20de%20Stat%20din%20Moldova%20Mateevici%2060&amp;output=embed" title="Localizarea Universității de Stat din Moldova pe Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+                <p class="small">Harta indică universitatea, nu sediul unui serviciu de asistență cibernetică.</p>
+                <a class="text-link" href="https://github.com/Okta20000/sigur-online" target="_blank" rel="noopener noreferrer">Fișierele proiectului pe GitHub</a>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p><strong>Sigur online</strong><br>Proiect individual la disciplina HTML, CSS</p>
+            <p>Stoian Oktavian<br>© <span id="an">2026</span></p>
+        </div>
+    </footer>
+    <a class="back-top" href="#sus" aria-label="Înapoi la începutul paginii">↑</a>
+</body>
+</html>
