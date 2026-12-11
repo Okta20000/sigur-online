@@ -7,14 +7,12 @@
     <title>Contact | Sigur online</title>
     <link rel="icon" href="../images/logo.svg" type="image/svg+xml">
     <link rel="stylesheet" href="../css/styles.css">
-    <script src="../js/script.js" defer></script>
 </head>
 <body id="sus">
     <a class="skip-link" href="#continut">Sari la conținut</a>
     <header class="site-header">
         <div class="container header-inner">
             <a class="brand" href="../index.html"><img src="../images/logo.svg" alt="" width="38" height="38">Sigur online</a>
-            <button class="menu-button" type="button" aria-expanded="false" aria-controls="meniu" hidden>Meniu</button>
             <nav id="meniu" aria-label="Meniu principal">
         <a href="../index.html">Acasă</a>
         <a href="../pages/riscuri.html">Riscuri online</a>
@@ -32,7 +30,7 @@
         <section class="container contact-layout">
             <div>
                 <h2>Lasă o sugestie</h2>
-                <p>Formularul demonstrează completarea și validarea datelor. Mesajul este afișat doar pe această pagină, fără a fi trimis sau salvat.</p>
+                <p>Formular demonstrativ pentru prezentarea câmpurilor HTML. Datele nu sunt trimise sau salvate.</p>
                 <form id="formular">
                     <label for="nume">Nume</label>
                     <input id="nume" name="nume" type="text" autocomplete="name" required maxlength="80">
@@ -40,10 +38,8 @@
                     <input id="email" name="email" type="email" autocomplete="email" required maxlength="120">
                     <label for="mesaj">Mesaj</label>
                     <textarea id="mesaj" name="mesaj" rows="5" required minlength="10" maxlength="1000"></textarea>
-                    <button class="button" type="submit">Previzualizează mesajul</button>
-                    <p id="rezultat" class="form-result" role="status" hidden></p>
+                    <button class="button" type="reset">Șterge câmpurile</button>
                 </form>
-                <noscript><p>Pentru previzualizare, activează JavaScript. Formularul nu transmite mesaje.</p></noscript>
             </div>
             <div class="map-panel">
                 <h2>Locul de studii</h2>
@@ -57,7 +53,7 @@
     <footer class="site-footer">
         <div class="container footer-inner">
             <p><strong>Sigur online</strong><br>Proiect individual la disciplina HTML, CSS</p>
-            <p>Stoian Oktavian<br>© <span id="an">2026</span></p>
+            <p>Stoian Oktavian<br>© 2026</p>
         </div>
     </footer>
     <a class="back-top" href="#sus" aria-label="Înapoi la începutul paginii">↑</a>

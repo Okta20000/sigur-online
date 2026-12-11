@@ -20,7 +20,6 @@ nav { display: flex; gap: 8px; }
 nav a { text-decoration: none; padding: 10px 16px; color: #40516a; border-radius: 4px; }
 nav a:hover, nav a.active { background: #edf3fa; color: #1d4c96; }
 nav a.active { font-weight: bold; }
-.menu-button { display: none; border: 1px solid #b4c4d9; border-radius: 4px; padding: 8px 14px; background: #fff; color: #18304c; }
 .hero { display: flex; align-items: center; gap: 48px; padding-top: 65px; padding-bottom: 65px; }
 .hero-copy { width: 50%; }
 .hero h1 { font-size: 4rem; }
@@ -59,11 +58,7 @@ caption { text-align: left; font-size: .9rem; color: #52647b; padding-bottom: 12
 th, td { padding: 17px; text-align: left; border-bottom: 1px solid #dce4ee; vertical-align: top; }
 thead { background: #edf3fa; }
 tbody th { min-width: 150px; }
-.videos { display: flex; gap: 28px; margin: 25px 0 35px; }
-.videos figure { width: 50%; }
 iframe { border: 0; }
-.videos iframe { width: 100%; aspect-ratio: 16 / 9; background: #edf3fa; }
-.videos figcaption { margin-top: 10px; font-size: .9rem; }
 .gallery { display: flex; flex-wrap: wrap; gap: 26px; padding-bottom: 20px; }
 .guide-card { width: calc((100% - 52px) / 3); border: 1px solid #dce4ee; border-radius: 5px; overflow: hidden; scroll-margin-top: 24px; }
 .guide-card img { width: 100%; transition: transform .2s; }
@@ -77,7 +72,6 @@ label { display: block; font-weight: bold; margin: 16px 0 6px; }
 input, textarea { width: 100%; padding: 10px 12px; border: 1px solid #a8bbd1; border-radius: 4px; color: #18304c; background: #fff; }
 textarea { resize: vertical; }
 form .button { margin-top: 16px; }
-.form-result { white-space: pre-wrap; overflow-wrap: anywhere; padding: 16px; margin-top: 20px; background: #edf3fa; border-left: 3px solid #2459ad; }
 .map { width: 100%; height: 320px; background: #edf3fa; margin: 8px 0 12px; }
 .small { font-size: .9rem; color: #52647b; }
 .site-footer { background: #f2f5f9; border-top: 1px solid #dce4ee; padding: 28px 0; color: #52647b; font-size: .9rem; }
@@ -107,15 +101,10 @@ form .button { margin-top: 16px; }
     .header-inner { min-height: 76px; flex-wrap: wrap; padding: 17px 0; }
     nav { flex-basis: 100%; flex-wrap: wrap; }
     nav a { flex: 1 0 40%; }
-    .js .menu-button { display: block; }
-    .js nav { display: none; }
-    .js nav.open { display: flex; flex-direction: column; }
     .hero { flex-direction: column; align-items: stretch; padding-top: 38px; padding-bottom: 35px; }
     .hero-copy, .hero-image { width: 100%; }
     .hero-image { max-width: 460px; align-self: center; }
     .hero .text-link { display: inline-block; margin-left: 12px; }
-    .intro-inner, .cards, .article-layout, .videos, .contact-layout { flex-direction: column; gap: 24px; }
-    .intro-inner h2, .card, .article-copy, .videos figure, .contact-layout > div { width: 100%; }
     .intro-inner { align-items: start; }
     .card h3 { min-height: 0; }
     .card img { float: left; margin: 0 18px 10px 0; }
