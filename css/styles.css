@@ -105,6 +105,8 @@ form .button { margin-top: 16px; }
     .hero-copy, .hero-image { width: 100%; }
     .hero-image { max-width: 460px; align-self: center; }
     .hero .text-link { display: inline-block; margin-left: 12px; }
+    .intro-inner, .cards, .article-layout, .contact-layout { flex-direction: column; gap: 24px; }
+    .intro-inner h2, .card, .article-copy, .contact-layout > div { width: 100%; }
     .intro-inner { align-items: start; }
     .card h3 { min-height: 0; }
     .card img { float: left; margin: 0 18px 10px 0; }
